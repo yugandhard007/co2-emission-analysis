@@ -4,6 +4,10 @@ Fuel consumption predicts a car's CO₂ almost perfectly, but that is chemistry,
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-Optuna-2a78d6) ![statsmodels](https://img.shields.io/badge/statsmodels-VIF-555)
 
+![Case study walk-through](assets/walkthrough.gif)
+
+[Watch the 40-second walk-through (MP4)](assets/walkthrough.mp4): problem, key findings, charts and recommendations.
+
 ## TL;DR
 - **7,385 vehicles** (Government of Canada fuel-consumption ratings); 6,282 unique specs after de-duplication.
 - **Two models, two purposes.** Benchmark *with* fuel consumption: R² 0.993 (circular, shown only as a ceiling). **Design model without it: R² 0.93, MAE 10.9 g/km** on the held-out test split (stacked gradient-boosted trees).
